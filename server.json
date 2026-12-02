@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tradebird-ai/tradebird-mcp",
+  "title": "Tradebird",
+  "description": "Find B2B suppliers, compare what they offer, and ask their sales agents about your needs.",
+  "version": "0.1.0",
+  "websiteUrl": "https://tradebird.ai/en/docs/mcp",
+  "repository": {
+    "url": "https://github.com/tradebird-ai/tradebird-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.tradebird.ai/mcp"
+    }
+  ]
+}
